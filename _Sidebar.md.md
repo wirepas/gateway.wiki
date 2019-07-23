@@ -1,1 +1,1 @@
-[Making a release](https://github.com/wirepas/gateway/wiki/_releases)
+[Making a release](https://github.com/wirepas/gateway/wiki/releases)
