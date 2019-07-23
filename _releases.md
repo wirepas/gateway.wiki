@@ -1,3 +1,5 @@
+```title:Making a release```
+
 Candidate, post and releases are done via Travis on a master branch tag. 
 
 Travis will update PyPi, Docker Hub and (this repository's) GitHub releases.
