@@ -4,7 +4,7 @@ This page cover briefly how we are using Travis to build and make the push and P
 
 One very important thing that will save you time is to understand that Travis has two domains:
 
-travis-ci.org and travis-ci.com
+travis-ci.org :heavy_multiplication_x: and travis-ci.com :heavy_check_mark: 
 
 You should **always** use travis-ci.com.
 
