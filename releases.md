@@ -12,5 +12,5 @@ Here are the steps to make a gateway release:
 3. Update the python transport service version under wirepas_gatewa/__about__.py to match the version set in (2.)
 4. Submit the change
 5. Once merge on master, tag the commit with vX.Y.Z and submit the tag
-6: :sparkle: Wait for Travis to complete :sparkle: 
-7: If this is a stable release, please merge the manifest branch into master
+6. :sparkle: Wait for Travis to complete :sparkle: 
+7. If this is a stable release, please merge the manifest branch into master
