@@ -6,6 +6,6 @@ Please feel free to suggest additions to this space by creating an issue.
 
 [Working with travis](https://github.com/wirepas/gateway/wiki/_travis)
 
-[Making a gateway release](https://github.com/wirepas/gateway/wiki/Making-a-release)
+[Making a gateway release](https://github.com/wirepas/gateway/wiki/_releases)
 
 
