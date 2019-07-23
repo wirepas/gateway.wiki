@@ -1,0 +1,24 @@
+# Understanding Travis
+
+This page cover briefly how we are using Travis to build and make the push and PR checks on contributions.
+
+One very important thing that will save you time is to understand that Travis has two domains:
+
+travis-ci.org and travis-ci.com
+
+You should **always** use travis-ci.com.
+
+If you are seeing weird build issues, please make sure that no one has activated builds on the .org side.
+ 
+# Configuring Travis
+The Travis configuration is done with the .yaml file located in the root of the repository. If this is your first time using Travis, [please review its introductory documentation](https://docs.travis-ci.com/user/for-beginners/).
+
+# Encrypting secrets
+Travis accepts secrets through its web interface or by specifying them under its yaml file. If you wish to create secrets for the file you will need to install the travis client and ensure that you use the --pro flag (as we are using the .com domain).
+
+[Read more on how to make secrets](https://docs.travis-ci.com/user/encryption-keys/#usage)
+
+
+
+
+
