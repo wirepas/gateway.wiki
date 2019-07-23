@@ -13,6 +13,11 @@ If you are seeing weird build issues, please make sure that no one has activated
 # Configuring Travis
 The Travis configuration is done with the .yaml file located in the root of the repository. If this is your first time using Travis, [please review its introductory documentation](https://docs.travis-ci.com/user/for-beginners/).
 
+Under the configuration file you specify which stages to run, when and what to do in them.
+
+Depending on the environment you pick, Travis will have a set of pre-defined stages and what it does in those, eg, the install stage for a python environment by default executes python setup.py.
+
+
 # Encrypting secrets
 Travis accepts secrets through its web interface or by specifying them under its yaml file. If you wish to create secrets for the file you will need to install the travis client and ensure that you use the --pro flag (as we are using the .com domain).
 
