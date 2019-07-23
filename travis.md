@@ -11,7 +11,7 @@ You should **always** use travis-ci.com.
 If you are seeing weird build issues, please make sure that no one has activated builds on the .org side.
  
 # Configuring Travis
-The Travis configuration is done with the .yaml file located in the root of the repository. If this is your first time using Travis, [please review its introductory documentation](https://docs.travis-ci.com/user/for-beginners/).
+The Travis configuration is done with the [.yaml file](https://github.com/wirepas/gateway/blob/master/.travis.yml) located in the root of the repository. If this is your first time using Travis, [please review its introductory documentation](https://docs.travis-ci.com/user/for-beginners/).
 
 Under the configuration file you specify which stages to run, when and what to do in them.
 
