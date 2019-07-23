@@ -1,4 +1,4 @@
-```title:Making a release```
+# Making a release
 
 Candidate, post and releases are done via Travis on a master branch tag. 
 
