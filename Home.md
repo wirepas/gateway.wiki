@@ -8,4 +8,6 @@ Please feel free to suggest additions to this space by creating an issue.
 
 [Making a gateway release](https://github.com/wirepas/gateway/wiki/releases)
 
+[How to start a native gateway with systemd](https://github.com/wirepas/tutorials/wiki/How-to-start-a-native-gateway-with-systemd)
+
 
