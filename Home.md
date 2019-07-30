@@ -4,7 +4,7 @@ This space serves as a collection of useful guides on how to admin and work with
 
 Please feel free to suggest additions to this space by creating an issue.
 
-[Working with travis](https://github.com/wirepas/gateway/wiki/travis)
+[Working with travis](https://github.com/wirepas/tutorials/wiki/travis)
 
 [Making a gateway release](https://github.com/wirepas/gateway/wiki/releases)
 
