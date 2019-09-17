@@ -10,4 +10,6 @@ Please feel free to suggest additions to this space by creating an issue.
 
 [How to start a native gateway with systemd](https://github.com/wirepas/gateway/wiki/How-to-start-a-native-gateway-with-systemd)
 
+[How to ensure a constant enumerated name for a USB sink](https://github.com/wirepas/gateway/wiki/How-to-ensure-a-constant-enumerated-name-for-a-USB-sink)
+
 
