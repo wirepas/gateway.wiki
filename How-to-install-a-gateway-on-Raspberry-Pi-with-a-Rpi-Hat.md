@@ -1,5 +1,5 @@
 Rpi Hat's are Raspberry Pi extension boards including a Ublox Nina module (NRF52840) already flashed with Wirepas Sink firmware.
-They can be bougth from : https://store.clemanis.com/fr/iot/1187-raspberry-hat.html
+They can be bought from : https://store.clemanis.com/en/iot/1187-raspberry-hat.html
 
 # Flash the Rpi Hat board :
 
