@@ -50,6 +50,6 @@ This step is optional, Rpi Hat boards should already be flash with the dualmcu_a
 # Configure the Rpi Hat :
 
 * Configure the Sink (network address, …) using wm-node-config:
-    * Ex. : wm-node-config -n 1 -r 17 -N 9763135 -c 7 -s sink1 -S 1 (wm-node-config --help for usage).
+    * Ex. : wm-node-conf set -n 1 -r 17 -N 9763135 -c 7 -s sink1 -S 1 (wm-node-conf --help for usage).
     * Don’t forget the -S 1 option to start the Sink.
 * If you use WNT (Wirepas Network Tool), don’t forget to enable the diagnostics for this network in WNT Client.
